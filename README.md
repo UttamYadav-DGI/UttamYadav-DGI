@@ -183,7 +183,7 @@ Hey! I'm **Uttam Yadav**, a passionate **Full Stack Developer** from Greater Noi
 
 ## 📈 Contribution Graph
 
-<div align="center">
+<div align="center ">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=UttamYadav-DGI&theme=tokyo-night&hide_border=true&area=true" />
 </div>
 
